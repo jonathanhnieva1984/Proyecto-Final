@@ -3,6 +3,7 @@
 * { 
     margin: 0;
     padding: 0;
+    max-width: 100%;
 }
 
 html{
@@ -16,10 +17,11 @@ html{
 }*/
 
 .titulo {
-    font-family: "Bitcount Prop Single Ink", system-ui;
-    background-image: linear-gradient(to right, red, blue);
+    height: 20vh;
+    font-weight: bold;
+    background-image: linear-gradient(to right, blue, red);
     display: flex;
-    justify-content: center;
+    justify-content:center;
     align-items: center;
     list-style: none;
     gap: 1rem;
@@ -36,25 +38,28 @@ html{
 /*Estilo de la seccion de la Barra de Navegación */
 
 .lista {
-    background-image: linear-gradient(to right, black, white);
-    background-attachment: fixed;
-    font-family: "Bitcount Prop Single Ink", system-ui;
-    
-}
-
-a { 
-    text-decoration: none;
+    background-image: linear-gradient(to right, blue, red);
+	position: fixed;
+	top: 10px;
+	right: 50%;
+	transform: translateX(50%);
+    border: 4px solid red blue red blue;
+	border-radius: 50px;
 }
 
 .menu-de-navegacion {
-    box-sizing:border-box;
-    display: flex;
-    gap: 1rem;
-    justify-content: space-between;
-    flex-wrap: wrap;
     list-style: none;
-    padding: 2rem;
-    font-size: 2rem;
+	display: flex;
+	justify-content:center;
+}
+
+nav ul li a {
+    display: inline-block;
+	padding: 15px 20px;
+	text-decoration: none;
+    color:lightyellow ;
+	font-size: 20px;
+
 }
 
 /* Estilo del logo */
@@ -174,6 +179,7 @@ a {
     padding-top: 30px;
     padding-left: 30px;
     padding-right: 30px;
+    max-width: 100%;
 }
 
 .estilo-del-figurar {
@@ -198,25 +204,24 @@ a {
 }
 
 .estilo-del-h2 {
-    font-family: "Bitcount Prop Single Ink", system-ui;
+    color: #000;
     font-size: 25px;
     font-weight: 900;
 }
 
 .estilo-de-la-descripcion-de-los-productos {
-    font-family: "Bitcount Prop Single Ink", system-ui;
+    fcolor: #000;
     font-size: 22px;
     font-weight: 900;
 }
 
 .estilo-del-precio-de-los-productos {
-    font-family: "Bitcount Prop Single Ink", system-ui;
+    color: #000;
     font-size: 20px;
     font-weight: 900;
 } 
 
 .estilo-del-boton-de-los-productos {
-    font-family: "Bitcount Prop Single Ink", system-ui;
     font-size: 18px;
     border: none;
     background: none;
@@ -229,7 +234,7 @@ a {
 /* Estilo del grid de los productos*/
 
 .div1 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red); 
     /*background-color: pink;*/
     border-radius: 10px;
     grid-area: 1 / 1 / 2 / 2;
@@ -244,7 +249,7 @@ a {
 }
 
 .div2 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 1 / 2 / 2 / 3;
 }
@@ -258,7 +263,7 @@ a {
 }
 
 .div3 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 1 / 3 / 2 / 4;
 }
@@ -272,7 +277,7 @@ a {
 }
 
 .div4 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 2 / 1 / 3 / 2;
 }
@@ -286,7 +291,7 @@ a {
 }
 
 .div5 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 2 / 2 / 3 / 3;
 }
@@ -300,7 +305,7 @@ a {
 }
 
 .div6 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 2 / 3 / 3 / 4;
 }
@@ -314,7 +319,7 @@ a {
 }
 
 .div7 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 3 / 1 / 4 / 2;
 }
@@ -328,7 +333,7 @@ a {
 }
 
 .div8 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 3 / 2 / 4 / 3;
 }
@@ -342,7 +347,7 @@ a {
 }
 
 .div9 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 3 / 3 / 4 / 4;
 }
@@ -356,7 +361,7 @@ a {
 }
 
 .div10 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 4 / 1 / 5 / 2;
 }
@@ -370,7 +375,7 @@ a {
 }
 
 .div11 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 4 / 2 / 5 / 3;
 }
@@ -384,7 +389,7 @@ a {
 }
 
 .div12 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 4 / 3 / 5 / 4;
 }
@@ -398,7 +403,7 @@ a {
 }
 
 .div13 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 5 / 1 / 6 / 2;
 }
@@ -412,7 +417,7 @@ a {
 }
 
 .div14 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 5 / 2 / 6 / 3;
 }
@@ -426,7 +431,7 @@ a {
 }
 
 .div15 {
-    background-image: linear-gradient(to right, #ffb8ff, #ffb9d8);
+    background-image: linear-gradient(to right, blue, red);
     border-radius: 10px;
     grid-area: 5 / 3 / 6 / 4;
 }
@@ -442,7 +447,7 @@ a {
 /* Estilos de la Sección de Contacto*/
   
 .texto-contacto-resaltado {
-    background-image: linear-gradient(to right, black, white);
+    background-image: linear-gradient(to right, blue, red);
     font-family: "Bitcount Prop Single Ink", system-ui;
     font-size: 3rem;
     display: flex;
@@ -506,7 +511,7 @@ a {
 .pie-de-pagina {
     font-size: 25px;
     padding: 2rem;
-    background-image: linear-gradient(to right, red, blue);
+    background-image: linear-gradient(to right, blue, red);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -515,6 +520,7 @@ a {
     flex-wrap: wrap;
     justify-content: center;
     font-weight: bold;
+    max-width: 100%;
 
 }
 
